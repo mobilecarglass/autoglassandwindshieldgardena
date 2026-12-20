@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-SITEMAP: http://site4849753.autoglassandwindshieldgardena.ga/sitemap.xml
+
+Sitemap: https://autoglassandwindshieldgardena.com/sitemap.xml
